@@ -13,27 +13,19 @@
 ## 👨‍💻 About Me
 
 - 🎓 Final-year Computer Engineering student seeking **Software Engineering / Full-Stack** roles.
-- 🤖 Exploring **AI/ML, RAG systems**, and intelligent full-stack applications.
-- 🧠 Practicing Data Structures and Algorithms using **C++**.
-- 💬 Ask me about **React, FastAPI, PostgreSQL, or OCR integrations**.
+- 🤖 Building **AI/ML, RAG systems**, and intelligent full-stack applications.
+- 🧠 Practicing Data Structures and Algorithms in **C++**.
 
 ## 🚀 Featured Project
 
 ### 💰 Moneo – AI-Powered Personal Finance Manager
 
-A full-stack personal finance platform that tracks transactions, automates receipt parsing, and generates actionable financial insights.
+A full-stack personal finance app that tracks transactions, scans receipts via OCR, and generates AI-driven financial insights.
 
-**Key Features**
-- Expense and income categorization with interactive financial dashboards.
-- Automated receipt scanning and data extraction using **Tesseract OCR**.
-- AI-powered financial insights and conversational assistance.
-- Responsive UI with seamless light and dark themes.
-
-**Tech Stack:** React, Tailwind CSS, FastAPI, Python, PostgreSQL, Tesseract OCR, OpenAI API.
+- **Core Features:** Expense/income dashboards, **Tesseract OCR** receipt parsing, AI financial assistant, and light/dark themes.
+- **Stack:** React, Tailwind CSS, FastAPI, Python, PostgreSQL, Tesseract OCR, OpenAI API.
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aryanp4200p/moneo)
-<!-- Uncomment and add your Vercel link below if deployed -->
-<!-- [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-36BCF7?style=for-the-badge&logo=vercel&logoColor=white)](https://your-moneo-link.vercel.app) -->
 
 ## 🛠️ Tech Stack
 
@@ -77,16 +69,16 @@ A full-stack personal finance platform that tracks transactions, automates recei
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 
-## 📊 GitHub Statistics
+## 🧑‍💻 `aryan.config.json`
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=aryanp4200p&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanp4200p&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+```json
+{
+  "role": "Final-Year Computer Engineering Student",
+  "focus": ["Full-Stack Architecture", "Applied AI & RAG", "DSA in C++"],
+  "building": "Moneo — AI Personal Finance & Receipt OCR Platform",
+  "openToWork": true
+}
 
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=aryanp4200p&theme=tokyonight&hide_border=true" />
-</p>
 
 ## 🤝 Connect With Me
 
