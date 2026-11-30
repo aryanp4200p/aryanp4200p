@@ -4,7 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-Year+Computer+Engineering+Student;Full+Stack+Developer;Building+AI+%26+RAG+Applications)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat)
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat" alt="aryanp4200p" />
+</p>
 
 </div>
 
@@ -93,5 +95,13 @@ A full-stack personal finance platform that tracks transactions, automates recei
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryannn10)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanpal9se@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/aryanp4200p)
+
+</div>
+
+---
+
+<div align="center">
+
+<i>"First, solve the problem. Then, write the code." — John Johnson</i>
 
 </div>
