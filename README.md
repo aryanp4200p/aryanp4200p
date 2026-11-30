@@ -102,6 +102,6 @@ A full-stack personal finance platform that tracks transactions, automates recei
 
 <div align="center">
 
-<i>"First, solve the problem. Then, write the code." — John Johnson</i>
+<i>"Simplicity is prerequisite for reliability." — Edsger W. Dijkstra</i>
 
 </div>
