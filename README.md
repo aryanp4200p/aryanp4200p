@@ -1,29 +1,37 @@
-<div align="center">
+ <div align="center">
 
 # Hi there, I'm Aryan Pal 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-Year+Computer+Engineering+Student;Full+Stack+Developer;Building+AI+%26+RAG+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast;Building+AI-Powered+Applications)](https://git.io/typing-svg)
 
 <p align="left">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=aryanp4200p.aryanp4200p" alt="Profile views" />
-</p>
-
+  <img src="https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat" alt="aryanp4200p" /></p>
 </div>
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-year Computer Engineering student seeking **Software Engineering / Full-Stack** roles.
-- 🤖 Building **AI/ML, RAG systems**, and intelligent full-stack applications.
-- 🧠 Practicing Data Structures and Algorithms in **C++**.
+I'm a final-year Computer Engineering student who enjoys building practical software, especially where full-stack development meets AI.
+
+- 🎓 Final-year Computer Engineering student.
+- 🤖 Exploring AI/ML, RAG systems, and intelligent applications.
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🧠 Practicing Data Structures and Algorithms using C++.
+- 🌱 Continuously learning and exploring new technologies.
 
 ## 🚀 Featured Project
 
 ### 💰 Moneo – AI-Powered Personal Finance Manager
 
-A full-stack personal finance app that tracks transactions, scans receipts via OCR, and generates AI-driven financial insights.
+A personal finance application that helps users track expenses, manage transactions, and gain financial insights using AI.
 
-- **Core Features:** Expense/income dashboards, **Tesseract OCR** receipt parsing, AI financial assistant, and light/dark themes.
-- **Stack:** React, Tailwind CSS, FastAPI, Python, PostgreSQL, Tesseract OCR, OpenAI API.
+**Key Features**
+- Expense and income tracking.
+- Receipt scanning using OCR.
+- Interactive financial dashboards and visualizations.
+- AI-powered financial insights and assistance.
+- Responsive interface with light and dark themes.
+
+**Tech Stack:** React, Tailwind CSS, FastAPI, Python, AI/ML.
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aryanp4200p/moneo)
 
@@ -69,16 +77,17 @@ A full-stack personal finance app that tracks transactions, scans receipts via O
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 
-## 🧑‍💻 `aryan.config.json`
+## 📊 GitHub Statistics
 
-```json
-{
-  "role": "Final-Year Computer Engineering Student",
-  "focus": ["Full-Stack Architecture", "Applied AI & RAG", "DSA in C++"],
-  "building": "Moneo — AI Personal Finance & Receipt OCR Platform",
-  "openToWork": true
-}
-```
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aryanp4200p&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanp4200p&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="60%" src="https://streak-stats.demolab.com?user=aryanp4200p&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ## 🤝 Connect With Me
 
@@ -94,6 +103,6 @@ A full-stack personal finance app that tracks transactions, scans receipts via O
 
 <div align="center">
 
-<i>"Simplicity is prerequisite for reliability." — Edsger W. Dijkstra</i>
+<i>"Building, learning, and improving — one project at a time."</i>
 
 </div>
