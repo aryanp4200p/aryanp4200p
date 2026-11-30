@@ -10,12 +10,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a final-year Computer Engineering student who enjoys building practical software, especially where full-stack development meets AI.
-
-- 🎓 Final-year Computer Engineering student.
-- 🤖 Exploring AI/ML, RAG systems, and intelligent applications.
-- 💻 Interested in Full-Stack Development and Software Engineering.
-- 🧠 Practicing Data Structures and Algorithms using C++.
+- 🎓 Final-year Computer Engineering student seeking **Software Engineering / Full-Stack** roles.
+- 🤖 Building **AI/ML, RAG systems**, and intelligent full-stack applications.
+- 🧠 Practicing Data Structures and Algorithms in **C++**.
 - 🌱 Continuously learning and exploring new technologies.
 
 ## 🚀 Featured Project
