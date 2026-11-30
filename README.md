@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-Year+Computer+Engineering+Student;Full+Stack+Developer;Building+AI+%26+RAG+Applications)](https://git.io/typing-svg)
 
 <p align="left">
-  <img src="[https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat)" alt="aryanp4200p" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=aryanp4200p.aryanp4200p" alt="Profile views" />
 </p>
 
 </div>
