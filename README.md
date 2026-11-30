@@ -1,39 +1,37 @@
- <div align="center">
+<div align="center">
 
 # Hi there, I'm Aryan Pal 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Full+Stack+Developer;AI+%26+ML+Enthusiast;Building+AI-Powered+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final-Year+Computer+Engineering+Student;Full+Stack+Developer;Building+AI+%26+RAG+Applications)](https://git.io/typing-svg)
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat" alt="aryanp4200p" /></p>
+![Profile Views](https://komarev.com/ghpvc/?username=aryanp4200p&label=Profile%20views&color=0e75b6&style=flat)
+
 </div>
 
 ## 👨‍💻 About Me
 
-I'm a final-year Computer Engineering student who enjoys building practical software, especially where full-stack development meets AI.
-
-- 🎓 Final-year Computer Engineering student.
-- 🤖 Exploring AI/ML, RAG systems, and intelligent applications.
-- 💻 Interested in Full-Stack Development and Software Engineering.
-- 🧠 Practicing Data Structures and Algorithms using C++.
-- 🌱 Continuously learning and exploring new technologies.
+- 🎓 Final-year Computer Engineering student seeking **Software Engineering / Full-Stack** roles.
+- 🤖 Exploring **AI/ML, RAG systems**, and intelligent full-stack applications.
+- 🧠 Practicing Data Structures and Algorithms using **C++**.
+- 💬 Ask me about **React, FastAPI, PostgreSQL, or OCR integrations**.
 
 ## 🚀 Featured Project
 
 ### 💰 Moneo – AI-Powered Personal Finance Manager
 
-A personal finance application that helps users track expenses, manage transactions, and gain financial insights using AI.
+A full-stack personal finance platform that tracks transactions, automates receipt parsing, and generates actionable financial insights.
 
 **Key Features**
-- Expense and income tracking.
-- Receipt scanning using OCR.
-- Interactive financial dashboards and visualizations.
-- AI-powered financial insights and assistance.
-- Responsive interface with light and dark themes.
+- Expense and income categorization with interactive financial dashboards.
+- Automated receipt scanning and data extraction using **Tesseract OCR**.
+- AI-powered financial insights and conversational assistance.
+- Responsive UI with seamless light and dark themes.
 
-**Tech Stack:** React, Tailwind CSS, FastAPI, Python, AI/ML.
+**Tech Stack:** React, Tailwind CSS, FastAPI, Python, PostgreSQL, Tesseract OCR, OpenAI API.
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/aryanp4200p/moneo)
+<!-- Uncomment and add your Vercel link below if deployed -->
+<!-- [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-36BCF7?style=for-the-badge&logo=vercel&logoColor=white)](https://your-moneo-link.vercel.app) -->
 
 ## 🛠️ Tech Stack
 
@@ -79,15 +77,14 @@ A personal finance application that helps users track expenses, manage transacti
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=aryanp4200p&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanp4200p&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aryanp4200p&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanp4200p&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="60%" src="https://streak-stats.demolab.com?user=aryanp4200p&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=aryanp4200p&theme=tokyonight&hide_border=true" />
+</p>
 
 ## 🤝 Connect With Me
 
@@ -96,13 +93,5 @@ A personal finance application that helps users track expenses, manage transacti
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryannn10)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanpal9se@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/aryanp4200p)
-
-</div>
-
----
-
-<div align="center">
-
-<i>"Building, learning, and improving — one project at a time."</i>
 
 </div>
