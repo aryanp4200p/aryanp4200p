@@ -77,13 +77,12 @@ A personal finance application that helps users track expenses, manage transacti
 ## 📊 GitHub Statistics
 
 <div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aryanp4200p&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanp4200p&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6" />
+</div>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aryanp4200p&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanp4200p&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="60%" src="https://streak-stats.demolab.com?user=aryanp4200p&theme=tokyonight&hide_border=true" />
-
+<div align="center">
+  <img width="62%" src="https://streak-stats.demolab.com?user=aryanp4200p&theme=tokyonight&hide_border=true&border_radius=10" />
 </div>
 
 ## 🤝 Connect With Me
